@@ -31,12 +31,14 @@
   ###   ●	Open the file from the USB storage and select the Print option.
 
 ## Input:
+<img width="800" height="434" alt="image" src="https://github.com/user-attachments/assets/2b968495-d321-4149-84ee-9c956b874c79" />
 
 ### Output:
+<img width="660" height="725" alt="Screenshot 2026-11-25 183659" src="https://github.com/user-attachments/assets/3b3e6739-78c8-4a19-87fc-c474ea67f445" />
 
 
-### Name:
-### Register Number:
+### Name:Dharun Vijay RV
+### Register Number:26019647
 
 ## RESULT:
 ###   Thus the given product is reverse engineered and prototyped using 3D Printer.
